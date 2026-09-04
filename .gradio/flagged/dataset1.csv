@@ -1,0 +1,87 @@
+x,output,timestamp
+"class BankAccount:
+
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+
+    def deposit(self, amount):
+        self.balance += amount
+        print(f""₹{amount} deposited"")
+
+    def show_balance(self):
+        print(f""{self.name} ka balance: ₹{self.balance}"")
+
+
+# Objects
+rahul = BankAccount(""Rahul"", 5000)
+aman = BankAccount(""Aman"", 10000)
+
+rahul.deposit(2000)
+rahul.show_balance()
+
+aman.show_balance()","class BankAccount:
+
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+
+    def deposit(self, amount):
+        self.balance += amount
+        print(f""₹{amount} deposited"")
+
+    def show_balance(self):
+        print(f""{self.name} ka balance: ₹{self.balance}"")
+
+
+# Objects
+rahul = BankAccount(""Rahul"", 5000)
+aman = BankAccount(""Aman"", 10000)
+
+rahul.deposit(2000)
+rahul.show_balance()
+
+aman.show_balance()",2026-09-04 16:08:32.175720
+"class BankAccount:
+
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+
+    def deposit(self, amount):
+        self.balance += amount
+        print(f""₹{amount} deposited"")
+
+    def show_balance(self):
+        print(f""{self.name} ka balance: ₹{self.balance}"")
+
+
+# Objects
+rahul = BankAccount(""Rahul"", 5000)
+aman = BankAccount(""Aman"", 10000)
+
+rahul.deposit(2000)
+rahul.show_balance()
+
+aman.show_balance()","class BankAccount:
+
+    def __init__(self, name, balance):
+        self.name = name
+        self.balance = balance
+
+    def deposit(self, amount):
+        self.balance += amount
+        print(f""₹{amount} deposited"")
+
+    def show_balance(self):
+        print(f""{self.name} ka balance: ₹{self.balance}"")
+
+
+# Objects
+rahul = BankAccount(""Rahul"", 5000)
+aman = BankAccount(""Aman"", 10000)
+
+rahul.deposit(2000)
+rahul.show_balance()
+
+aman.show_balance()",2026-09-04 16:08:34.408364
